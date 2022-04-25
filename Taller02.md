@@ -10,6 +10,6 @@
 * https://www.ibm.com/ec-es
 * https://aws.amazon.com/es/types-of-cloud-computing/
 * https://aws.amazon.com/es/?nc2=h_l
-#Integrantes
+# Integrantes
 * Pablo Saraguro
 * Miguel Caraguay
